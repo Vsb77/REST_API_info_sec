@@ -1,7 +1,7 @@
 # Incident API
 
 REST API подсистемы регистрации инцидентов информационной безопасности
-(Контрольная работа №2, вариант 2).
+(Контрольная работа, вариант 2).
 
 ## Стек
 Python 3.12+, FastAPI, SQLAlchemy 2.x, Alembic, Pydantic 2, JWT (PyJWT), bcrypt, pytest + httpx.
